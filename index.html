@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tamil Nadu • A guide to South India</title>
+<style>
+@font-face{font-family:Anton;src:url(Anton.ttf)}
+*{box-sizing:border-box;margin:0}
+:root{--ink:#082e2c;--teal:#00635b;--paper:#fff9ea;--sun:#ffb42c;--gap:clamp(10px,1vw,22px);scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:bold 1rem Arial,sans-serif;padding:0 var(--gap)}
+header,footer,nav,.intro,.row{display:flex;align-items:center;justify-content:space-between}
+header,footer{padding:.5em .4em;border-bottom:3px solid;text-transform:uppercase;font-size:clamp(14px,1.45vw,36px);letter-spacing:-.04em}
+nav{gap:3vw;position:absolute;left:50%;transform:translateX(-50%)}
+.logo{font:1.75em/1 Anton;letter-spacing:-.04em;display:flex;gap:.32em;align-items:center}
+svg{width:1em;height:1em;fill:#f9a318}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:.2em}
+h1,h2,strong{font:normal 18vw/1.2 Anton,sans-serif;letter-spacing:-.035em;color:var(--teal);text-transform:uppercase}
+h1{overflow:hidden}
+h1 span{display:block;width:max-content;padding-right:.035em;white-space:nowrap;transform-origin:left center}
+.intro{font-size:2.45vw;letter-spacing:-.055em;padding:0 .14em .62em}
+.intro a{font-size:.68em;text-transform:uppercase;letter-spacing:-.035em}
+#places{display:grid;grid-template-columns:1.07fr 1fr;grid-template-rows:repeat(2,21vw);gap:var(--gap)}
+button,summary{cursor:pointer;font:inherit;color:inherit;border:none}
+.place{position:relative;isolation:isolate;overflow:hidden;background:var(--teal);color:white;display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:1.5vw;font-size:clamp(16px,1.45vw,32px);letter-spacing:-.03em}
+.place:first-child{grid-row:span 2}
+.place:before,.place:after{content:"";position:absolute;inset:0;z-index:-1;transition:transform .6s;background:var(--photo) center/cover}
+.place:after{background:linear-gradient(155deg,#001e21ac,transparent 62%)}
+.place:first-child:before{background-position:center top}.place:hover:before{transform:scale(1.05)}
+strong{color:var(--paper);font-size:5vw;line-height:1.12;margin-bottom:.45vw}
+.place:first-child strong{font-size:7vw}
+.plus{position:absolute;right:1.3vw;top:1.3vw;background:var(--sun);width:1.25em;height:1.25em;display:grid;place-content:center;border-radius:50%;color:var(--ink);font:normal clamp(25px,2.4vw,65px)/1 Arial;transition:transform .35s}
+.place:hover .plus{transform:rotate(90deg)}
+.split{margin-top:var(--gap);border-top:3px solid;display:grid;grid-template-columns:1.07fr 1fr;gap:var(--gap);padding:4vw 0}
+h2{font-size:9vw;line-height:1.1}
+article,dialog{font-size:clamp(18px,1.8vw,38px);letter-spacing:-.035em;line-height:1.32}
+p+p{margin-top:.8em}
+summary{list-style:none;padding:.65em 0;display:flex;justify-content:space-between}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+'}details[open] summary:after{content:'−'}
+details{border-bottom:2px solid}
+details p{padding-bottom:1.3em;font-weight:400;letter-spacing:-.015em;font-size:max(1rem,.83em)}
+footer{border-top:3px solid;border-bottom:none;padding:1em 0}
+dialog{margin:auto;width:min(92%,620px);border:none;background:var(--paper);color:var(--ink);padding:clamp(20px,3vw,42px);font-size:1.2rem}
+dialog::backdrop{background:#001e21bb}
+dialog h2{font-size:min(11vw,4.3rem);margin:.35em 0}
+dialog button{background:var(--sun);padding:.4em .8em}
+dialog a{display:inline-block;margin-top:1.2em;text-decoration:underline}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:760px){
+header,footer{padding:12px 0}header>span{display:none}nav{position:static;transform:none;gap:4vw}
+h1{margin:2vw 0}.intro{font-size:4.1vw;padding-bottom:4vw}.intro a{display:none}
+#places,.split{grid-template-columns:1fr;grid-template-rows:auto}
+.place,.place:first-child{min-height:52vw;padding:4vw;grid-row:auto}
+.place:first-child{min-height:86vw}
+strong,.place:first-child strong{font-size:10vw}.plus{right:4vw;top:4vw}
+h2{font-size:15vw}.split{padding:7vw 0;gap:5vw}footer{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<body id="top">
+<header><a href="#top" class="logo" aria-label="Tamil Nadu home"><svg viewBox="-20 -20 40 40" aria-hidden="true"><path id="petal" d="M0 0Q-10-18 0-20Q10-18 0 0"/><g id="pair"><use href="#petal" transform="rotate(45)"/><use href="#petal" transform="rotate(90)"/></g><use href="#pair" transform="rotate(90)"/><use href="#pair" transform="rotate(180)"/><use href="#petal" transform="rotate(315)"/><circle r="5" fill="#082e2c"/></svg>TN</a>
+<nav><a href="#places">Places</a><a href="#culture">Culture</a><a href="#food">Food</a></nav><span>South India</span></header>
+<main>
+<h1><span>TAMIL NADU</span></h1>
+<div class="intro"><p>Temple towns / Tea hills / Coastlines</p><a href="#places">Explore places ↓</a></div>
+<section id="places" aria-label="Explore places">
+<button class="place" style="--photo:url(madurai.webp)"><strong>Madurai</strong>The temple city<span class="plus" aria-hidden="true">+</span></button>
+<button class="place" style="--photo:url(coonoor.webp)"><strong>Coonoor</strong>Tea gardens of the Nilgiris<span class="plus" aria-hidden="true">+</span></button>
+<button class="place" style="--photo:url(coast.webp)"><strong>Mamallapuram</strong>The Coromandel Coast<span class="plus" aria-hidden="true">+</span></button>
+</section>
+<section class="split" id="culture"><h2>Culture</h2><article><p>In January, watch the rice pot. At Pongal, the moment milk and rice bubble over the rim is cause for celebration. The overflow stands for abundance in the year ahead.</p><p>Look down at the doorstep, too. A kolam begins with dots of rice flour. A line curves around them until a pattern fills the threshold.</p></article></section>
+<section class="split" id="food"><h2>At the table</h2><article>
+<details open><summary>Ven pongal</summary><p>Rice and moong dal cook together until soft. Black pepper, cumin, curry leaves and cashews sizzle in ghee before they’re stirred through. Try a spoonful with coconut chutney.</p></details>
+<details><summary>Madurai jigarthanda</summary><p>A cold glass of thickened milk, almond gum and syrup, finished with a scoop of ice cream. The jelly-like pieces at the bottom are part of the pleasure.</p></details>
+<details><summary>Filter coffee</summary><p>Hot water drips slowly through ground coffee in a metal filter. The strong brew meets hot milk, then travels back and forth between a tumbler and a wide metal bowl to build a cap of foam.</p></details>
+</article></section>
+</main>
+<footer><span>Tamil Nadu • India</span><a href="#top">Back to top ↑</a></footer>
+<dialog aria-labelledby="city"><div class="row"><span></span><button autofocus>Close</button></div><h2 id="city"></h2><p></p><a target="_blank" rel="noopener">Open in Google Maps</a></dialog>
+<script>
+const title=document.querySelector('h1 span')
+function fit(){title.style.transform='scaleX('+title.parentNode.clientWidth/title.offsetWidth+')'}
+fit();document.fonts.ready.then(fit);window.addEventListener('resize',fit)
+const notes=[
+['Meenakshi Amman Temple, Madurai','Start in the streets around Meenakshi Sundareswarar Temple. Look up between the shopfronts and you’ll see a gopuram, a gateway tower covered in rows of painted figures. Follow the streets around the complex to see the towers from different angles.'],
+['Coonoor Railway Station, Tamil Nadu','Arrive on the Nilgiri Mountain Railway from Mettupalayam. The climb gives you a slow view of the hills before the train pulls into Coonoor. Spend the afternoon among the trees at Sim’s Park and stop for a cup of local tea.'],
+['Shore Temple, Mamallapuram','Begin by the Bay of Bengal at the Shore Temple. Then walk inland to the great open-air relief known as Arjuna’s Penance. Look for the family of elephants and the tiny cat balancing among the figures carved into the rock.']]
+const modal=document.querySelector('dialog')
+document.querySelectorAll('.place').forEach((button,i)=>button.onclick=()=>{
+modal.querySelector('h2').textContent=button.firstElementChild.textContent
+modal.querySelector('span').textContent=button.childNodes[1].textContent
+modal.querySelector('p').textContent=notes[i][1]
+modal.querySelector('a').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(notes[i][0])
+modal.showModal()})
+modal.querySelector('button').onclick=()=>modal.close()
+</script>
+</body></html>
